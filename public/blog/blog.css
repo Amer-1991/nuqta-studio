@@ -68,6 +68,12 @@ a:hover { text-decoration: underline; }
   transition: background 0.2s;
 }
 .nav-cta:hover { background: var(--purple-700); text-decoration: none; }
+@media (max-width: 639px) {
+  .nav-inner { padding: 12px 16px; }
+  .nav-links { gap: 14px; }
+  .nav-links a:not(.nav-cta) { display: none; }
+  .nav-cta { padding: 8px 14px; white-space: nowrap; }
+}
 
 /* Article layout */
 .article-container {

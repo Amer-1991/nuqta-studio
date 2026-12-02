@@ -104,6 +104,7 @@ A: Yes. We serve all of Saudi Arabia and the GCC remotely.
 
 ## Blog / Articles (Arabic, SEO-optimized)
 
+- **كيف تبدأ منصة خدمات محلية في السعودية وكم تكلفتها؟ دليل عملي 2026** (2026-12-02): https://nuqta-studio.com/blog/local-services-platform-cost-saudi.html
 - **كيف تدمج الذكاء الاصطناعي في شركتك السعودية 2026: 10 حالات استخدام عملية** (2026-04-20): https://nuqta-studio.com/blog/ai-integration-saudi-business.html
 - **تكلفة تصميم متجر إلكتروني 2026: سلة، زد، أم متجر مخصّص؟ المقارنة الكاملة** (2026-04-18): https://nuqta-studio.com/blog/ecommerce-store-cost-salla-zid-custom.html
 - **أفضل شركات تطوير المواقع والتطبيقات في السعودية 2026: دليل المقارنة الشامل** (2026-04-15): https://nuqta-studio.com/blog/best-web-development-companies-saudi-arabia.html
