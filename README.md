@@ -1,71 +1,56 @@
-# عامر الودعاني - معرض أعمال ثلاثي الأبعاد
+# استوديو نقطة | Nuqta Dev Studio
 
-موقع شخصي تفاعلي ثلاثي الأبعاد لمطور فول-ستاك ومؤسس تقني.
+موقع **استوديو نقطة**: استوديو تطوير برمجيات في السعودية يبني المواقع، المتاجر الإلكترونية، تطبيقات الجوال، منصات SaaS، وحلول الذكاء الاصطناعي والأتمتة للشركات.
 
-## 🚀 المميزات
+Website of **Nuqta Dev Studio**, a software development studio in Saudi Arabia building websites, online stores, iOS and Android apps, SaaS platforms, and AI and automation for businesses in Riyadh, Jeddah, Dammam and across the GCC.
 
-- **تصميم ثلاثي الأبعاد** باستخدام Three.js
-- **واجهة تفاعلية** مع React و Framer Motion
-- **دعم RTL** للغة العربية
-- **نموذج اتصال** متصل بـ WhatsApp
-- **تصميم متجاوب** لجميع الأجهزة
+- الموقع: https://nuqta-studio.com/
+- المدونة: https://nuqta-studio.com/blog/
+- للمساعدات الذكية: https://nuqta-studio.com/llms.txt
+- واتساب: https://wa.me/966596562019
+- البريد: hello@nuqta-studio.com
 
-## 🛠️ التقنيات المستخدمة
+## Stack
 
-- React 18
-- TypeScript
-- Three.js
-- React Three Fiber
-- Framer Motion
-- Tailwind CSS
-- Vite
+React 18, TypeScript, Vite, Tailwind CSS, Framer Motion. Hosted on Cloudflare Workers with static assets; every push to `main` deploys.
 
-## 📦 التثبيت والتشغيل
+## Development
 
 ```bash
-# تثبيت المتطلبات
 npm install
-
-# تشغيل في وضع التطوير
-npm run dev
-
-# بناء المشروع
-npm run build
-
-# معاينة البناء
-npm run preview
+npm run dev          # local site
+npm run build        # blog + client build + homepage prerender
+npx wrangler dev     # run the production Worker locally on the built site
 ```
 
-## 🌐 النشر على GitHub Pages
+## How the site is put together
 
-### الطريقة الأولى: النشر التلقائي (مُوصى به)
+| Path | What it is |
+|---|---|
+| `src/` | Homepage (React). Prerendered to static HTML at build time by `scripts/prerender.mjs`. |
+| `content/blog/*.md` | Blog articles. One markdown file per article with front matter. |
+| `scripts/build-blog.mjs` | Builds article pages, blog index, sitemap, RSS, `llms.txt` article list, `llms-full.txt`, search index and `.well-known` discovery files. |
+| `worker/index.js` | Serves Markdown to AI agents (`Accept: text/markdown`), site search at `/.well-known/search`, discovery headers, canonical redirects. |
+| `scripts/indexnow-submit.mjs` | Pings Bing and other IndexNow engines; runs from GitHub Actions on every blog push. |
+| `scripts/seo-*.mjs`, `scripts/daily-bot.mjs` | Daily Search Console and Bing report, see `SEO_BOT_SETUP.md`. |
 
-1. تأكد من أن المشروع موجود على GitHub
-2. اذهب إلى Settings > Pages
-3. اختر Source: "GitHub Actions"
-4. ادفع التغييرات إلى branch `main`
-5. سيتم النشر تلقائياً
+## Adding an article
 
-### الطريقة الثانية: النشر اليدوي
+1. Create `content/blog/<slug>.md` (slug in lowercase English words joined by `-`):
 
-```bash
-# تثبيت gh-pages
-npm install gh-pages --save-dev
+   ```markdown
+   ---
+   title: عنوان المقال
+   description: وصف من 120 إلى 160 حرفاً
+   keywords: كلمة, كلمة
+   tag: تصنيف قصير
+   date: 2026-12-02
+   ---
+   ## أول عنوان فرعي
+   ...
+   ## الأسئلة الشائعة
+   ### سؤال؟
+   جواب.
+   ```
 
-# النشر
-npm run deploy
-```
-
-## 📱 الوصول للموقع
-
-بعد النشر، سيكون الموقع متاحاً على:
-**https://Amer-1991.github.io/cuddly-octo-waddle**
-
-## 📞 التواصل
-
-- **WhatsApp:** +966 59 905 0500
-- **البريد الإلكتروني:** ameralwadani@mail.com
-
-## 📄 الترخيص
-
-هذا المشروع مرخص تحت رخصة MIT.
+2. Run `npm run blog:build`, then commit and push. The FAQ section becomes FAQPage structured data automatically.

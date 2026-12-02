@@ -2,10 +2,9 @@ import React, { useState } from "react";
 import { motion } from "framer-motion";
 
 import { SectionWrapper } from "../../hoc";
-import { config } from "../../constants/config";
+import { config, WHATSAPP_NUMBER } from "../../constants/config";
 import { trackWhatsAppClick } from "../../utils/track";
 
-const WHATSAPP_NUMBER = "966596562019";
 const INITIAL_STATE = { name: "", email: "", mobile: "", message: "" };
 
 const Contact = () => {

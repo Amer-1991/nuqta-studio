@@ -83,3 +83,5 @@ export const config: TConfig = {
     },
   },
 };
+
+export const WHATSAPP_NUMBER = "966596562019";

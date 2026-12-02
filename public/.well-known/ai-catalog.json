@@ -1,0 +1,54 @@
+{
+  "specVersion": "0.91",
+  "host": {
+    "name": "Nuqta Dev Studio",
+    "alternateName": "استوديو نقطة",
+    "domain": "nuqta-studio.com",
+    "url": "https://nuqta-studio.com/",
+    "contact": "hello@nuqta-studio.com"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:nuqta-studio.com:docs:llms",
+      "displayName": "Nuqta Dev Studio overview for AI assistants",
+      "type": "text/markdown",
+      "url": "https://nuqta-studio.com/llms.txt",
+      "representativeQueries": [
+        "Saudi web development company",
+        "شركة تطوير مواقع في السعودية",
+        "mobile app development cost Saudi Arabia"
+      ]
+    },
+    {
+      "identifier": "urn:air:nuqta-studio.com:search:site",
+      "displayName": "Nuqta Dev Studio site search",
+      "type": "text/markdown",
+      "url": "https://nuqta-studio.com/.well-known/search?q={query}",
+      "representativeQueries": [
+        "كم تكلفة تصميم موقع في السعودية",
+        "React Native vs Flutter Saudi apps",
+        "AI integration for Saudi businesses"
+      ]
+    },
+    {
+      "identifier": "urn:air:nuqta-studio.com:skills:index",
+      "displayName": "Nuqta Dev Studio agent skills",
+      "type": "application/json",
+      "url": "https://nuqta-studio.com/.well-known/agent-skills/index.json",
+      "representativeQueries": [
+        "hire a Saudi software studio",
+        "request a quote for an app in Saudi Arabia"
+      ]
+    },
+    {
+      "identifier": "urn:air:nuqta-studio.com:docs:articles",
+      "displayName": "Nuqta Dev Studio articles (full text)",
+      "type": "text/plain",
+      "url": "https://nuqta-studio.com/llms-full.txt",
+      "representativeQueries": [
+        "تكلفة متجر إلكتروني سلة زد",
+        "digital transformation Vision 2030 guide"
+      ]
+    }
+  ]
+}

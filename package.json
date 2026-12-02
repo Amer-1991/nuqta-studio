@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc && vite build",
+    "build": "tsc && node scripts/build-blog.mjs && vite build && vite build --ssr src/entry-server.tsx --outDir dist-ssr && node scripts/prerender.mjs",
     "preview": "vite preview",
     "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
     "ts:check": "tsc --noEmit",
@@ -14,7 +14,8 @@
     "seo:fetch": "node scripts/seo-fetch.mjs",
     "seo:analyze": "node scripts/seo-analyze.mjs",
     "seo:report": "node scripts/seo-report.mjs",
-    "bot:daily": "node scripts/daily-bot.mjs"
+    "bot:daily": "node scripts/daily-bot.mjs",
+    "blog:build": "node scripts/build-blog.mjs"
   },
   "dependencies": {
     "framer-motion": "^9.0.7",
@@ -35,9 +36,11 @@
     "eslint-config-prettier": "^9.1.0",
     "eslint-plugin-react-hooks": "^4.6.0",
     "eslint-plugin-react-refresh": "^0.4.5",
+    "marked": "^15.0.12",
     "postcss": "^8.4.21",
     "prettier": "^3.1.1",
     "tailwindcss": "^3.2.6",
+    "turndown": "^7.2.5",
     "typescript": "^5.2.2",
     "vite": "^6.0.0"
   }

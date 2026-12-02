@@ -23,8 +23,7 @@ const ProjectCard: React.FC<{ index: number } & TProject> = ({
     >
       <a
         href={sourceCodeLink}
-        target="_blank"
-        rel="noopener noreferrer"
+        {...(sourceCodeLink.startsWith("http") ? { target: "_blank", rel: "noopener" } : {})}
         className="block"
       >
         <div className="relative overflow-hidden">

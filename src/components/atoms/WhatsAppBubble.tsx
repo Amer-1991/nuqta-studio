@@ -1,6 +1,6 @@
+import { WHATSAPP_NUMBER } from "../../constants/config";
 import { trackWhatsAppClick } from "../../utils/track";
 
-const WHATSAPP_NUMBER = "966596562019";
 const DEFAULT_MESSAGE = "مرحباً نقطة، أود التواصل معكم بخصوص مشروع.";
 
 const WhatsAppBubble = () => {

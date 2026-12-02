@@ -15,7 +15,7 @@ Medium / Dev.to / HashNode.
 
 ## Required: GitHub repository secrets
 
-Set these at: `github.com/Amer-1991/amer/settings/secrets/actions`
+Set these at: `github.com/Amer-1991/nuqta-studio/settings/secrets/actions`
 
 ### 1. `GSC_SERVICE_ACCOUNT_JSON` — Google Search Console (required)
 

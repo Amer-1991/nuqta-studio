@@ -69,7 +69,7 @@ const projects: TProject[] = [
       { name: "FastAPI", color: "text-purple-500" },
     ],
     image: workHalaai,
-    sourceCodeLink: "https://nuqta-studio.com/#contact",
+    sourceCodeLink: "https://halaai.sa",
   },
   {
     name: "هلا سايتس",
@@ -92,7 +92,7 @@ const projects: TProject[] = [
       { name: "Workflow", color: "text-purple-600" },
     ],
     image: workHalaflow,
-    sourceCodeLink: "https://nuqta-studio.com/#contact",
+    sourceCodeLink: "/#contact",
   },
   {
     name: "هلا نافِس",
@@ -103,7 +103,7 @@ const projects: TProject[] = [
       { name: "Data", color: "text-purple-600" },
     ],
     image: workNafis,
-    sourceCodeLink: "https://nuqta-studio.com/#contact",
+    sourceCodeLink: "/#contact",
   },
   {
     name: "هلا فِت",
@@ -114,7 +114,7 @@ const projects: TProject[] = [
       { name: "AI", color: "text-purple-600" },
     ],
     image: workHalafit,
-    sourceCodeLink: "https://nuqta-studio.com/#contact",
+    sourceCodeLink: "https://fit.halaai.sa",
   },
   {
     name: "بال",
@@ -125,7 +125,7 @@ const projects: TProject[] = [
       { name: "Voice AI", color: "text-purple-600" },
     ],
     image: workBal,
-    sourceCodeLink: "https://nuqta-studio.com/#contact",
+    sourceCodeLink: "/#contact",
   },
 ];
 

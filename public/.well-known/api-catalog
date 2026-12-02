@@ -1,0 +1,19 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://nuqta-studio.com/.well-known/search",
+      "service-desc": [
+        {
+          "href": "https://nuqta-studio.com/.well-known/openapi.json",
+          "type": "application/json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://nuqta-studio.com/llms.txt",
+          "type": "text/markdown"
+        }
+      ]
+    }
+  ]
+}
