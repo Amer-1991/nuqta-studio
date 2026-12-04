@@ -104,6 +104,7 @@ A: Yes. We serve all of Saudi Arabia and the GCC remotely.
 
 ## Blog / Articles (Arabic, SEO-optimized)
 
+- **React Native أم Flutter لتطبيقك في السعودية؟ مقارنة عملية 2026** (2026-12-04): https://nuqta-studio.com/blog/react-native-vs-flutter-saudi.html
 - **أفضل شركات تطوير التطبيقات في السعودية: كيف تتحقق من تقييماتها 2026** (2026-12-03): https://nuqta-studio.com/blog/verify-app-development-company-saudi.html
 - **كيف تبدأ منصة خدمات محلية في السعودية وكم تكلفتها؟ دليل عملي 2026** (2026-12-02): https://nuqta-studio.com/blog/local-services-platform-cost-saudi.html
 - **كيف تدمج الذكاء الاصطناعي في شركتك السعودية 2026: 10 حالات استخدام عملية** (2026-04-20): https://nuqta-studio.com/blog/ai-integration-saudi-business.html
