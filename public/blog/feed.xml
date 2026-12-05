@@ -6,7 +6,15 @@
     <atom:link href="https://nuqta-studio.com/blog/feed.xml" rel="self" type="application/rss+xml" />
     <description>مقالات عن تطوير المواقع والتطبيقات والذكاء الاصطناعي للشركات السعودية</description>
     <language>ar-SA</language>
-    <lastBuildDate>Fri, 04 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <item>
+      <title>دمج Apple Pay ومدى في متجرك الإلكتروني: الخطوات الكاملة 2026</title>
+      <link>https://nuqta-studio.com/blog/apple-pay-mada-store-integration.html</link>
+      <guid isPermaLink="true">https://nuqta-studio.com/blog/apple-pay-mada-store-integration.html</guid>
+      <pubDate>Sat, 05 Dec 2026 06:00:00 GMT</pubDate>
+      <category>تجارة إلكترونية</category>
+      <description>كيف تضيف الدفع بمدى و Apple Pay لمتجرك أو تطبيقك في السعودية: اختيار بوابة الدفع، المستندات المطلوبة، إعداد Apple Pay، الاختبار، وأخطاء تؤخر التفعيل.</description>
+    </item>
     <item>
       <title>React Native أم Flutter لتطبيقك في السعودية؟ مقارنة عملية 2026</title>
       <link>https://nuqta-studio.com/blog/react-native-vs-flutter-saudi.html</link>
