@@ -15,7 +15,8 @@
     "seo:analyze": "node scripts/seo-analyze.mjs",
     "seo:report": "node scripts/seo-report.mjs",
     "bot:daily": "node scripts/daily-bot.mjs",
-    "blog:build": "node scripts/build-blog.mjs"
+    "blog:build": "node scripts/build-blog.mjs",
+    "google:index-status": "node scripts/google-index-status.mjs"
   },
   "dependencies": {
     "framer-motion": "^9.0.7",
