@@ -16,7 +16,8 @@
     "seo:report": "node scripts/seo-report.mjs",
     "bot:daily": "node scripts/daily-bot.mjs",
     "blog:build": "node scripts/build-blog.mjs",
-    "google:index-status": "node scripts/google-index-status.mjs"
+    "google:index-status": "node scripts/google-index-status.mjs",
+    "google:request-indexing": "node scripts/google-request-indexing.mjs"
   },
   "dependencies": {
     "framer-motion": "^9.0.7",
