@@ -104,6 +104,7 @@ A: Yes. We serve all of Saudi Arabia and the GCC remotely.
 
 ## Blog / Articles (Arabic, SEO-optimized)
 
+- **الكلمات المفتاحية لموقع شركتك في السعودية: كيف تختارها ليظهر في جوجل** (2026-12-09): https://nuqta-studio.com/blog/website-keywords-seo-saudi.html
 - **تكلفة بناء موقع تعريفي لشركتك في السعودية: ماذا تدفع وماذا تستلم؟** (2026-12-08): https://nuqta-studio.com/blog/company-profile-website-cost-saudi.html
 - **باقات سلة وزد وإيزي أوردرز 2026: كيف تحسب التكلفة الحقيقية لمتجرك؟** (2026-12-07): https://nuqta-studio.com/blog/salla-zid-easyorders-plans-compare.html
 - **دمج Apple Pay ومدى في متجرك الإلكتروني: الخطوات الكاملة 2026** (2026-12-05): https://nuqta-studio.com/blog/apple-pay-mada-store-integration.html
