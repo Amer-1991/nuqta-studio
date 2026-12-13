@@ -6,7 +6,15 @@
     <atom:link href="https://nuqta-studio.com/blog/feed.xml" rel="self" type="application/rss+xml" />
     <description>مقالات عن تطوير المواقع والتطبيقات والذكاء الاصطناعي للشركات السعودية</description>
     <language>ar-SA</language>
-    <lastBuildDate>Sat, 12 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <item>
+      <title>الفرق بين MVP والمنتج الكامل: بأيهما تبدأ مشروعك التقني في السعودية؟</title>
+      <link>https://nuqta-studio.com/blog/mvp-vs-full-product-saudi.html</link>
+      <guid isPermaLink="true">https://nuqta-studio.com/blog/mvp-vs-full-product-saudi.html</guid>
+      <pubDate>Sun, 13 Dec 2026 06:00:00 GMT</pubDate>
+      <category>منصات وتطبيقات</category>
+      <description>دليل عملي لأصحاب المشاريع في السعودية: ما هو MVP، متى تبدأ بنسخة أولى ومتى تبني المنتج الكامل، كيف تختار مزايا النسخة الأولى، وما الأخطاء التي تفسدها.</description>
+    </item>
     <item>
       <title>هل تحتاج شركتك لوحة تحكم مخصصة؟ متى تستحق وكم تكلف في السعودية</title>
       <link>https://nuqta-studio.com/blog/custom-dashboard-for-saudi-business.html</link>
