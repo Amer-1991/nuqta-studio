@@ -95,6 +95,7 @@ A: Yes. We serve all of Saudi Arabia and the GCC remotely.
 
 ## Blog / Articles (Arabic, SEO-optimized)
 
+- **كيف يخفّض الذكاء الاصطناعي تكاليف دعم العملاء في شركتك السعودية؟** (2026-12-14): https://nuqta-studio.com/blog/ai-customer-support-cost-saudi.html
 - **الفرق بين MVP والمنتج الكامل: بأيهما تبدأ مشروعك التقني في السعودية؟** (2026-12-13): https://nuqta-studio.com/blog/mvp-vs-full-product-saudi.html
 - **هل تحتاج شركتك لوحة تحكم مخصصة؟ متى تستحق وكم تكلف في السعودية** (2026-12-12): https://nuqta-studio.com/blog/custom-dashboard-for-saudi-business.html
 - **كيف تخفّض تكلفة موقعك أو تطبيقك في السعودية دون أن تخسر الجودة؟** (2026-12-11): https://nuqta-studio.com/blog/reduce-software-project-cost-saudi.html
