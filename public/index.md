@@ -104,6 +104,7 @@ A: Yes. We serve all of Saudi Arabia and the GCC remotely.
 
 ## Blog / Articles (Arabic, SEO-optimized)
 
+- **أهم مميزات المتجر الإلكتروني الناجح في السعودية: 3 لا تستغني عنها** (2026-12-15): https://nuqta-studio.com/blog/essential-online-store-features-saudi.html
 - **كيف يخفّض الذكاء الاصطناعي تكاليف دعم العملاء في شركتك السعودية؟** (2026-12-14): https://nuqta-studio.com/blog/ai-customer-support-cost-saudi.html
 - **الفرق بين MVP والمنتج الكامل: بأيهما تبدأ مشروعك التقني في السعودية؟** (2026-12-13): https://nuqta-studio.com/blog/mvp-vs-full-product-saudi.html
 - **هل تحتاج شركتك لوحة تحكم مخصصة؟ متى تستحق وكم تكلف في السعودية** (2026-12-12): https://nuqta-studio.com/blog/custom-dashboard-for-saudi-business.html
