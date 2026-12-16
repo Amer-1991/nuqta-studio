@@ -3,11 +3,19 @@
   "google": {
     "source": "google",
     "totalClicks": 0,
-    "totalImpressions": 5,
+    "totalImpressions": 8,
     "avgCTR": 0,
-    "avgPosition": 20.6,
-    "totalQueries": 5,
+    "avgPosition": 16,
+    "totalQueries": 8,
     "topQueries": [
+      {
+        "query": "mvp",
+        "clicks": 0,
+        "impressions": 1,
+        "topPage": "https://nuqta-studio.com/blog/mvp-vs-full-product-saudi.html",
+        "avgPosition": 11,
+        "ctr": 0
+      },
       {
         "query": "nukta studio",
         "clicks": 0,
@@ -41,11 +49,27 @@
         "ctr": 0
       },
       {
+        "query": "معنى mvp",
+        "clicks": 0,
+        "impressions": 1,
+        "topPage": "https://nuqta-studio.com/blog/mvp-vs-full-product-saudi.html",
+        "avgPosition": 11,
+        "ctr": 0
+      },
+      {
         "query": "نقطه",
         "clicks": 0,
         "impressions": 1,
         "topPage": "https://nuqta-studio.com/",
         "avgPosition": 60,
+        "ctr": 0
+      },
+      {
+        "query": "وكم تكلفتها",
+        "clicks": 0,
+        "impressions": 1,
+        "topPage": "https://nuqta-studio.com/blog/local-services-platform-cost-saudi.html",
+        "avgPosition": 3,
         "ctr": 0
       }
     ],
@@ -164,17 +188,17 @@
         "ctr": 0.5
       },
       {
-        "query": "كم رسوم الويب سايد",
-        "impressions": 1,
-        "clicks": 0,
-        "avgPosition": 2,
-        "ctr": 0
-      },
-      {
         "query": "سعر باقة النمو في زد السعودية في السنة",
         "impressions": 1,
         "clicks": 0,
         "avgPosition": 4,
+        "ctr": 0
+      },
+      {
+        "query": "كم رسوم الويب سايد",
+        "impressions": 1,
+        "clicks": 0,
+        "avgPosition": 2,
         "ctr": 0
       },
       {
@@ -185,17 +209,17 @@
         "ctr": 0
       },
       {
-        "query": "دليل تكلفة تصميم موقع إلكتروني في السعودية 2026: تحديثات الأسعار والشروط",
-        "impressions": 1,
-        "clicks": 0,
-        "avgPosition": 7,
-        "ctr": 0
-      },
-      {
         "query": "فريق تكبر لتطوير المواقع",
         "impressions": 1,
         "clicks": 0,
         "avgPosition": 3,
+        "ctr": 0
+      },
+      {
+        "query": "دليل تكلفة تصميم موقع إلكتروني في السعودية 2026: تحديثات الأسعار والشروط",
+        "impressions": 1,
+        "clicks": 0,
+        "avgPosition": 7,
         "ctr": 0
       }
     ]
