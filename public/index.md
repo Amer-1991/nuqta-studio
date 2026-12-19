@@ -104,6 +104,7 @@ A: Yes. We serve all of Saudi Arabia and the GCC remotely.
 
 ## Blog / Articles (Arabic, SEO-optimized)
 
+- **كم تكلفة موقع أو تطبيق لشركة عقارات في السعودية؟ دليل عملي 2026** (2026-12-19): https://nuqta-studio.com/blog/real-estate-website-app-cost-saudi.html
 - **كم تكلفة تطبيق طلبات لمطعم في السعودية؟ تطبيق خاص أم تطبيقات التوصيل؟** (2026-12-18): https://nuqta-studio.com/blog/restaurant-ordering-app-cost-saudi.html
 - **كم تكلفة نظام حجز مواعيد للعيادات في السعودية؟ موقع أم تطبيق؟** (2026-12-17): https://nuqta-studio.com/blog/clinic-booking-system-cost-saudi.html
 - **تكلفة تطوير متجر إلكتروني بالعربية والإنجليزية في السعودية 2026** (2026-12-16): https://nuqta-studio.com/blog/arabic-ecommerce-development-cost.html
