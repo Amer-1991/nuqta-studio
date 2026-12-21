@@ -116,3 +116,4 @@ The daily agent appends here after each run. Prevents repeating the same topic/p
 2026-12-18 | Reddit (r/SaudiArabia) | Article:restaurant-ordering-app-cost-saudi | تطبيق مطعم خاص أم تطبيقات التوصيل: السؤال أي طلب يروح وين، أربع علامات لوقت القناة الخاصة، نسخة أولى صغيرة، خطة تعريف العملاء، وما تجهزه قبل عرض السعر
 2026-12-19 | Bayt.com (Directory) | Article:real-estate-website-app-cost-saudi | موقع أو تطبيق لشركة العقارات: موقع تعريفي أم منصة أم بوابة إدارة أملاك حسب ما يفعله الزائر، وأخطاء العروض القديمة والصور بلا معلومات (تحديث نبذة ملف الشركة والتخصصات)
 2026-12-20 | LinkedIn | Article:fashion-online-store-features-saudi | متجر الأزياء يخسر عملاءه بسبب المقاس والإرجاع: دليل مقاسات لكل منتج، استبدال من الجوال، تتبع بثلاث رسائل، وآخر موعد طلب قبل العيد
+2026-12-21 | Quora | Article:web-developer-small-cities-saudi | مطور ويب في مدينتك أم شركة عن بُعد: متى تختار المحلي، نصف ساعة تحقق قبل الدفع، دفعات مقابل ما تراه، وما يجب أن يكون باسمك
