@@ -95,6 +95,7 @@ A: Yes. We serve all of Saudi Arabia and the GCC remotely.
 
 ## Blog / Articles (Arabic, SEO-optimized)
 
+- **5 أخطاء شائعة عند اختيار شركة تطوير المواقع في السعودية وكيف تتجنبها** (2026-12-22): https://nuqta-studio.com/blog/mistakes-choosing-web-development-company.html
 - **مطور ويب في مدينتك أم شركة عن بُعد؟ دليل بقيق والمدن الصغيرة بالسعودية** (2026-12-21): https://nuqta-studio.com/blog/web-developer-small-cities-saudi.html
 - **متجر أزياء إلكتروني في السعودية: ما الميزات الأهم للتوصيل والإرجاع والتتبع؟** (2026-12-20): https://nuqta-studio.com/blog/fashion-online-store-features-saudi.html
 - **كم تكلفة موقع أو تطبيق لشركة عقارات في السعودية؟ دليل عملي 2026** (2026-12-19): https://nuqta-studio.com/blog/real-estate-website-app-cost-saudi.html
