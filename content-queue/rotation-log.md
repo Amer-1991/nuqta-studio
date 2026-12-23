@@ -118,3 +118,4 @@ The daily agent appends here after each run. Prevents repeating the same topic/p
 2026-12-20 | LinkedIn | Article:fashion-online-store-features-saudi | متجر الأزياء يخسر عملاءه بسبب المقاس والإرجاع: دليل مقاسات لكل منتج، استبدال من الجوال، تتبع بثلاث رسائل، وآخر موعد طلب قبل العيد
 2026-12-21 | Quora | Article:web-developer-small-cities-saudi | مطور ويب في مدينتك أم شركة عن بُعد: متى تختار المحلي، نصف ساعة تحقق قبل الدفع، دفعات مقابل ما تراه، وما يجب أن يكون باسمك
 2026-12-22 | Mostaql | Article:mistakes-choosing-web-development-company | ورقة نطاق العمل قبل الدفعة الأولى: الصفحات باسمها، المزايا وما هو خارج النطاق، مراحل يراها العميل، المطلوب من العميل، الملكية والدعم، واختبار تسليم الموقع في يوم واحد
+2026-12-23 | Twitter/X | Article:salon-appointment-booking-system-saudi | نظام حجز للصالونات: تجربة أسبوع بورقة وقلم قبل الاشتراك، ضبط مدد الخدمات، العربون للخدمات الطويلة والمواسم فقط، سؤال تصدير قائمة العملاء، ومتى يستحق النظام المخصص
