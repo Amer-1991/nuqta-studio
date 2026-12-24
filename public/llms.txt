@@ -95,6 +95,7 @@ A: Yes. We serve all of Saudi Arabia and the GCC remotely.
 
 ## Blog / Articles (Arabic, SEO-optimized)
 
+- **التحول الرقمي للمنشآت الصغيرة في السعودية: بماذا تبدأ بميزانية محدودة؟** (2026-12-24): https://nuqta-studio.com/blog/small-business-digital-first-steps-saudi.html
 - **نظام حجز مواعيد للصالونات ومراكز التجميل: جاهز أم مخصّص؟ دليل 2026** (2026-12-23): https://nuqta-studio.com/blog/salon-appointment-booking-system-saudi.html
 - **5 أخطاء شائعة عند اختيار شركة تطوير المواقع في السعودية وكيف تتجنبها** (2026-12-22): https://nuqta-studio.com/blog/mistakes-choosing-web-development-company.html
 - **مطور ويب في مدينتك أم شركة عن بُعد؟ دليل بقيق والمدن الصغيرة بالسعودية** (2026-12-21): https://nuqta-studio.com/blog/web-developer-small-cities-saudi.html
