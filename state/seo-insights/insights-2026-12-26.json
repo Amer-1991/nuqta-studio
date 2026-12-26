@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-26",
+  "google": {
+    "source": "google",
+    "totalClicks": 0,
+    "totalImpressions": 22,
+    "avgCTR": 0,
+    "avgPosition": 28,
+    "totalQueries": 8,
+    "topQueries": [
+      {
+        "query": "ما الميزات الأهم عند اختيار متجر أزياء، مثل سرعة التوصيل والإرجاع والتتبع؟",
+        "clicks": 0,
+        "impressions": 8,
+        "topPage": "https://nuqta-studio.com/blog/",
+        "avgPosition": 2.875,
+        "ctr": 0
+      },
+      {
+        "query": "مميزات المتجر الإلكتروني",
+        "clicks": 0,
+        "impressions": 4,
+        "topPage": "https://nuqta-studio.com/blog/essential-online-store-features-saudi.html",
+        "avgPosition": 49,
+        "ctr": 0
+      },
+      {
+        "query": "نظام حجز مواعيد",
+        "clicks": 0,
+        "impressions": 3,
+        "topPage": "https://nuqta-studio.com/blog/clinic-booking-system-cost-saudi.html",
+        "avgPosition": 82,
+        "ctr": 0
+      },
+      {
+        "query": "nuqta",
+        "clicks": 0,
+        "impressions": 2,
+        "topPage": "https://nuqta-studio.com/",
+        "avgPosition": 28.5,
+        "ctr": 0
+      },
+      {
+        "query": "معنى mvp",
+        "clicks": 0,
+        "impressions": 2,
+        "topPage": "https://nuqta-studio.com/blog/mvp-vs-full-product-saudi.html",
+        "avgPosition": 13,
+        "ctr": 0
+      },
+      {
+        "query": "mvp development saudi arabia",
+        "clicks": 0,
+        "impressions": 1,
+        "topPage": "https://nuqta-studio.com/blog/mvp-vs-full-product-saudi.html",
+        "avgPosition": 18,
+        "ctr": 0
+      },
+      {
+        "query": "لنقطة",
+        "clicks": 0,
+        "impressions": 1,
+        "topPage": "https://nuqta-studio.com/",
+        "avgPosition": 4,
+        "ctr": 0
+      },
+      {
+        "query": "موقع مواعيد",
+        "clicks": 0,
+        "impressions": 1,
+        "topPage": "https://nuqta-studio.com/blog/clinic-booking-system-cost-saudi.html",
+        "avgPosition": 46,
+        "ctr": 0
+      }
+    ],
+    "page2Opportunities": [],
+    "lowCtrPages": [],
+    "risingQueries": [],
+    "decliningQueries": []
+  },
+  "bing": {
+    "source": "bing",
+    "totalQueries": 81,
+    "topQueries": [
+      {
+        "query": "مفتاح بحث لخدمات تطوير المواقع في السعودية",
+        "impressions": 4,
+        "clicks": 0,
+        "avgPosition": 5,
+        "ctr": 0
+      },
+      {
+        "query": "الأسعار الرسمية سلة زد إيزي أوردرز 2026",
+        "impressions": 4,
+        "clicks": 0,
+        "avgPosition": 6,
+        "ctr": 0
+      },
+      {
+        "query": "تكلفة متجر زد السعودية 2026",
+        "impressions": 3,
+        "clicks": 0,
+        "avgPosition": 3,
+        "ctr": 0
+      },
+      {
+        "query": "arabic language e-commerce site development pricing",
+        "impressions": 3,
+        "clicks": 0,
+        "avgPosition": 5,
+        "ctr": 0
+      },
+      {
+        "query": "كيف أبدأ منصة خدمات محلية تكلفة",
+        "impressions": 3,
+        "clicks": 0,
+        "avgPosition": 4,
+        "ctr": 0
+      },
+      {
+        "query": "أفضل وكالات تطوير مواقع في السعودية",
+        "impressions": 3,
+        "clicks": 0,
+        "avgPosition": 7,
+        "ctr": 0
+      },
+      {
+        "query": "أسعار تصميم موقع الكتروني في السعودية",
+        "impressions": 3,
+        "clicks": 0,
+        "avgPosition": 3,
+        "ctr": 0
+      },
+      {
+        "query": "أفضل شركات تطوير التطبيقات السعودية تقييمات 2026",
+        "impressions": 3,
+        "clicks": 0,
+        "avgPosition": 6,
+        "ctr": 0
+      },
+      {
+        "query": "نقطة ستديو",
+        "impressions": 3,
+        "clicks": 0,
+        "avgPosition": 6,
+        "ctr": 0
+      },
+      {
+        "query": "مطور ويب بقيق، السعودية connections followers",
+        "impressions": 3,
+        "clicks": 0,
+        "avgPosition": 7,
+        "ctr": 0
+      },
+      {
+        "query": "تكلفة بناء موقع تعريفي في السغودية",
+        "impressions": 2,
+        "clicks": 1,
+        "avgPosition": 4,
+        "ctr": 0.5
+      },
+      {
+        "query": "نقطة ستديو",
+        "impressions": 2,
+        "clicks": 0,
+        "avgPosition": 4,
+        "ctr": 0
+      },
+      {
+        "query": "كيف تنجح في الدخول للسوق في خدمات وحلول الذكاء الاصطناعي",
+        "impressions": 2,
+        "clicks": 0,
+        "avgPosition": 7,
+        "ctr": 0
+      },
+      {
+        "query": "تصميم مواقع ليلى السعودية",
+        "impressions": 2,
+        "clicks": 0,
+        "avgPosition": 6,
+        "ctr": 0
+      },
+      {
+        "query": "رسوم تصميم موقع المشروع في السعودية",
+        "impressions": 2,
+        "clicks": 0,
+        "avgPosition": 8,
+        "ctr": 0
+      },
+      {
+        "query": "شركات تطوير المواقع والتطبيقات",
+        "impressions": 2,
+        "clicks": 1,
+        "avgPosition": 1,
+        "ctr": 0.5
+      },
+      {
+        "query": "مطور ويب رنية، السعودية connections followers",
+        "impressions": 2,
+        "clicks": 0,
+        "avgPosition": 10,
+        "ctr": 0
+      },
+      {
+        "query": "كم رسوم الويب سايد",
+        "impressions": 1,
+        "clicks": 0,
+        "avgPosition": 2,
+        "ctr": 0
+      },
+      {
+        "query": "سعر باقة النمو في زد السعودية في السنة",
+        "impressions": 1,
+        "clicks": 0,
+        "avgPosition": 4,
+        "ctr": 0
+      },
+      {
+        "query": "8 studio saudi webdevilopment",
+        "impressions": 1,
+        "clicks": 0,
+        "avgPosition": 8,
+        "ctr": 0
+      }
+    ]
+  }
+}
