@@ -6,7 +6,15 @@
     <atom:link href="https://nuqta-studio.com/blog/feed.xml" rel="self" type="application/rss+xml" />
     <description>مقالات عن تطوير المواقع والتطبيقات والذكاء الاصطناعي للشركات السعودية</description>
     <language>ar-SA</language>
-    <lastBuildDate>Sun, 27 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <item>
+      <title>كم تكلفة منصة تعليمية لمركز تدريب في السعودية؟ جاهزة أم مخصصة؟</title>
+      <link>https://nuqta-studio.com/blog/training-platform-cost-saudi.html</link>
+      <guid isPermaLink="true">https://nuqta-studio.com/blog/training-platform-cost-saudi.html</guid>
+      <pubDate>Mon, 28 Dec 2026 06:00:00 GMT</pubDate>
+      <category>منصات وتطبيقات</category>
+      <description>دليل لمراكز التدريب في السعودية: ما الذي يحدد تكلفة المنصة التعليمية، ومتى يكفيك موقع تسجيل، ومتى تختار منصة جاهزة أو مخصصة، وما تجهزه قبل طلب السعر.</description>
+    </item>
     <item>
       <title>كم تكلفة صيانة الموقع أو التطبيق بعد الإطلاق في السعودية؟ دليل 2026</title>
       <link>https://nuqta-studio.com/blog/website-app-maintenance-cost-saudi.html</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 10 Apr 2026 06:00:00 GMT</pubDate>
       <category>التحول الرقمي</category>
       <description>خارطة طريق عملية للتحول الرقمي في الشركات السعودية: كيف تختار أول عملية، وترتب المشاريع، وتقيس النتيجة، وتتجنب الأخطاء، مع نطاق الأسعار والمدد المعتادة.</description>
-    </item>
-    <item>
-      <title>دليل تطوير تطبيق جوال في السعودية 2026: الأنواع والتكاليف والمدة</title>
-      <link>https://nuqta-studio.com/blog/mobile-app-development-saudi.html</link>
-      <guid isPermaLink="true">https://nuqta-studio.com/blog/mobile-app-development-saudi.html</guid>
-      <pubDate>Sun, 05 Apr 2026 06:00:00 GMT</pubDate>
-      <category>تطبيقات الجوال</category>
-      <description>دليل عملي لتطوير تطبيق iOS وAndroid في السعودية: أنواع التطبيقات، ما الذي يحدد التكلفة والمدة، التقنية المناسبة، وكيف تختار الجهة المطوّرة.</description>
     </item>
   </channel>
 </rss>
