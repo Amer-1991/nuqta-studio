@@ -6,7 +6,15 @@
     <atom:link href="https://nuqta-studio.com/blog/feed.xml" rel="self" type="application/rss+xml" />
     <description>مقالات عن تطوير المواقع والتطبيقات والذكاء الاصطناعي للشركات السعودية</description>
     <language>ar-SA</language>
-    <lastBuildDate>Mon, 28 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <item>
+      <title>هل يحتاج متجرك الإلكتروني تطبيق جوال في السعودية؟ التكلفة وأهم المزايا</title>
+      <link>https://nuqta-studio.com/blog/online-store-mobile-app-saudi.html</link>
+      <guid isPermaLink="true">https://nuqta-studio.com/blog/online-store-mobile-app-saudi.html</guid>
+      <pubDate>Tue, 29 Dec 2026 06:00:00 GMT</pubDate>
+      <category>تجارة إلكترونية</category>
+      <description>متى يستحق متجرك الإلكتروني تطبيق جوال في السعودية ومتى يكفي الموقع؟ مقارنة عملية، وأهم مزايا تطبيق التسوق، وما يحدد التكلفة، وما تجهزه قبل البدء.</description>
+    </item>
     <item>
       <title>كم تكلفة منصة تعليمية لمركز تدريب في السعودية؟ جاهزة أم مخصصة؟</title>
       <link>https://nuqta-studio.com/blog/training-platform-cost-saudi.html</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 15 Apr 2026 06:00:00 GMT</pubDate>
       <category>مقارنة واختيار</category>
       <description>كيف تختار شركة تطوير مواقع وتطبيقات في السعودية 2026؟ مقارنة بين الوكالات والاستوديوهات والمستقلين، المعايير الأساسية، وأسئلة يجب طرحها قبل التوقيع.</description>
-    </item>
-    <item>
-      <title>التحول الرقمي للشركات السعودية ورؤية 2030: كيف تبدأ؟</title>
-      <link>https://nuqta-studio.com/blog/digital-transformation-vision-2030.html</link>
-      <guid isPermaLink="true">https://nuqta-studio.com/blog/digital-transformation-vision-2030.html</guid>
-      <pubDate>Fri, 10 Apr 2026 06:00:00 GMT</pubDate>
-      <category>التحول الرقمي</category>
-      <description>خارطة طريق عملية للتحول الرقمي في الشركات السعودية: كيف تختار أول عملية، وترتب المشاريع، وتقيس النتيجة، وتتجنب الأخطاء، مع نطاق الأسعار والمدد المعتادة.</description>
     </item>
   </channel>
 </rss>

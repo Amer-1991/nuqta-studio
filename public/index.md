@@ -104,6 +104,7 @@ A: Yes. We serve all of Saudi Arabia and the GCC remotely.
 
 ## Blog / Articles (Arabic, SEO-optimized)
 
+- **هل يحتاج متجرك الإلكتروني تطبيق جوال في السعودية؟ التكلفة وأهم المزايا** (2026-12-29): https://nuqta-studio.com/blog/online-store-mobile-app-saudi.html
 - **كم تكلفة منصة تعليمية لمركز تدريب في السعودية؟ جاهزة أم مخصصة؟** (2026-12-28): https://nuqta-studio.com/blog/training-platform-cost-saudi.html
 - **كم تكلفة صيانة الموقع أو التطبيق بعد الإطلاق في السعودية؟ دليل 2026** (2026-12-27): https://nuqta-studio.com/blog/website-app-maintenance-cost-saudi.html
 - **شركات تطوير المنصات في السعودية: كيف تختار من يبني منصتك الإلكترونية؟** (2026-12-26): https://nuqta-studio.com/blog/platform-development-company-saudi.html
