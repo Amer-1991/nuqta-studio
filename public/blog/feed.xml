@@ -6,7 +6,15 @@
     <atom:link href="https://nuqta-studio.com/blog/feed.xml" rel="self" type="application/rss+xml" />
     <description>مقالات عن تطوير المواقع والتطبيقات والذكاء الاصطناعي للشركات السعودية</description>
     <language>ar-SA</language>
-    <lastBuildDate>Tue, 29 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <item>
+      <title>سياسة الإرجاع والاستبدال للمتجر الإلكتروني في السعودية: كيف تكتبها؟</title>
+      <link>https://nuqta-studio.com/blog/return-policy-online-store-saudi.html</link>
+      <guid isPermaLink="true">https://nuqta-studio.com/blog/return-policy-online-store-saudi.html</guid>
+      <pubDate>Wed, 30 Dec 2026 06:00:00 GMT</pubDate>
+      <category>تجارة إلكترونية</category>
+      <description>دليل عملي لكتابة سياسة إرجاع واستبدال واضحة لمتجرك في السعودية: مدة السبعة أيام، ومن يدفع الشحن، والاستثناءات، ونموذج تعدّله، وما يتغير في 2027.</description>
+    </item>
     <item>
       <title>هل يحتاج متجرك الإلكتروني تطبيق جوال في السعودية؟ التكلفة وأهم المزايا</title>
       <link>https://nuqta-studio.com/blog/online-store-mobile-app-saudi.html</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 18 Apr 2026 06:00:00 GMT</pubDate>
       <category>تجارة إلكترونية</category>
       <description>مقارنة شاملة بين سلة وزد والمتجر المخصّص في 2026، الأسعار، المزايا، العيوب، وكيف تختار المنصّة المناسبة لمتجرك الإلكتروني في السعودية.</description>
-    </item>
-    <item>
-      <title>أفضل شركات تطوير المواقع والتطبيقات في السعودية 2026: دليل المقارنة الشامل</title>
-      <link>https://nuqta-studio.com/blog/best-web-development-companies-saudi-arabia.html</link>
-      <guid isPermaLink="true">https://nuqta-studio.com/blog/best-web-development-companies-saudi-arabia.html</guid>
-      <pubDate>Wed, 15 Apr 2026 06:00:00 GMT</pubDate>
-      <category>مقارنة واختيار</category>
-      <description>كيف تختار شركة تطوير مواقع وتطبيقات في السعودية 2026؟ مقارنة بين الوكالات والاستوديوهات والمستقلين، المعايير الأساسية، وأسئلة يجب طرحها قبل التوقيع.</description>
     </item>
   </channel>
 </rss>
