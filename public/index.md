@@ -104,6 +104,7 @@ A: Yes. We serve all of Saudi Arabia and the GCC remotely.
 
 ## Blog / Articles (Arabic, SEO-optimized)
 
+- **كيف تختار شركة شحن لمتجرك الإلكتروني في السعودية وتربطها به؟** (2026-12-31): https://nuqta-studio.com/blog/online-store-shipping-company-saudi.html
 - **سياسة الإرجاع والاستبدال للمتجر الإلكتروني في السعودية: كيف تكتبها؟** (2026-12-30): https://nuqta-studio.com/blog/return-policy-online-store-saudi.html
 - **هل يحتاج متجرك الإلكتروني تطبيق جوال في السعودية؟ التكلفة وأهم المزايا** (2026-12-29): https://nuqta-studio.com/blog/online-store-mobile-app-saudi.html
 - **كم تكلفة منصة تعليمية لمركز تدريب في السعودية؟ جاهزة أم مخصصة؟** (2026-12-28): https://nuqta-studio.com/blog/training-platform-cost-saudi.html
